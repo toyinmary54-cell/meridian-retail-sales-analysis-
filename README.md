@@ -38,7 +38,7 @@ What I Did
 6. Built an Excel dashboard: I brought the key figures and charts together in one dashboard to give a clear picture of the company’s sales performance.
 
 Dashboard
-
+![Meridian Retail Sales Dashboard](dashboard.png)
 Key Findings
 
 * Monthly and regional performance: October recorded the highest net revenue at ₦1,097,230, while March recorded the lowest at ₦564,240. Lagos State recorded the highest net revenue (₦2,879,060) and estimated gross profit (₦973,860). Abuja (FCT) recorded the lowest, with ₦697,895 revenue and ₦239,795 estimated gross profit.
